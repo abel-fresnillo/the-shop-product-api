@@ -28,7 +28,7 @@
     "helmet": "^8.2.0",
     "postgres": "^3.4.9",
     "winston": "^3.19.0",
-    "winston-loki": "^6.1.4",
+    "winston-loki": "^6.1.5",
     "zod": "^4.4.3"
   },
   "devDependencies": {
